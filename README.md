@@ -1,84 +1,48 @@
 <div align="center">
-<br>
-<h1>VENOM</h1>
-<h3>Masked intelligence operative</h3>
-<p>You won't find my face here. You'll find my work.</p>
-<p><kbd>&nbsp;Assembly&nbsp;</kbd> <kbd>&nbsp;C&nbsp;</kbd> <kbd>&nbsp;C++&nbsp;</kbd> <kbd>&nbsp;Rust&nbsp;</kbd> <kbd>&nbsp;Go&nbsp;</kbd> <kbd>&nbsp;C#&nbsp;</kbd> <kbd>&nbsp;TypeScript&nbsp;</kbd> <kbd>&nbsp;Python&nbsp;</kbd></p>
-<br>
-<table>
-<tr>
-<td align="center" width="280">
-<h3>10 years</h3>
-<p>in the field</p>
-<p></p>
-</td>
-<td align="center" width="280">
-<h3>2020 – 2023</h3>
-<p>off the grid</p>
-<p></p>
-</td>
-<td align="center" width="280">
-<h3>2024</h3>
-<p>back since mid-year</p>
-<p></p>
-</td>
-</tr>
-</table>
-<br>
-<h2>What I do</h2>
-</div>
 
-<table>
-<tr>
-<td valign="top" width="420">
-<h3>Systems</h3>
-<p>Drivers, services, and tooling that works close to memory and processes.</p>
-<p><sub><b>C &nbsp;·&nbsp; C++ &nbsp;·&nbsp; Rust</b></sub></p>
-<p></p>
-</td>
-<td valign="top" width="420">
-<h3>Reverse engineering</h3>
-<p>Taking software apart to learn what it really does, with or without the source.</p>
-<p><sub><b>Assembly &nbsp;·&nbsp; C</b></sub></p>
-<p></p>
-</td>
-</tr>
-<tr>
-<td valign="top" width="420">
-<h3>Security</h3>
-<p>Detection engines, sandboxing and system hardening.</p>
-<p><sub><b>Rust &nbsp;·&nbsp; C++ &nbsp;·&nbsp; C#</b></sub></p>
-<p></p>
-</td>
-<td valign="top" width="420">
-<h3>Networks</h3>
-<p>Protocols, traffic analysis and collectors built for heavy volume.</p>
-<p><sub><b>Go &nbsp;·&nbsp; Rust</b></sub></p>
-<p></p>
-</td>
-</tr>
-<tr>
-<td valign="top" width="420">
-<h3>Intelligence</h3>
-<p>Open-source collection, linking people to events, and automated reporting.</p>
-<p><sub><b>Python &nbsp;·&nbsp; TypeScript</b></sub></p>
-<p></p>
-</td>
-<td valign="top" width="420">
-<h3>Backend</h3>
-<p>APIs, automation and the databases behind them.</p>
-<p><sub><b>TypeScript &nbsp;·&nbsp; Go &nbsp;·&nbsp; SQL</b></sub></p>
-<p></p>
-</td>
-</tr>
-</table>
+# **VENOM**
 
-<div align="center">
-<br>
-<h2>How I work</h2>
-<p>I approach software the way an analyst approaches a case.<br>
-I trace events back to their source, question my first impression,<br>
-and stay on the detail that doesn't fit.</p>
-<br>
-<p><sub><b>The mask stays on.</b></sub></p>
+### **Masked Intelligence Operative**
+
+**You won't find my face here. You'll find my work.**
+
+<img src="./assets/line.svg" width="100%" alt="">
+
+### **My Languages**
+
+<img src="./assets/javascript.svg" width="150" alt="JavaScript">
+<img src="./assets/typescript.svg" width="150" alt="TypeScript">
+<img src="./assets/python.svg" width="150" alt="Python">
+<img src="./assets/sql.svg" width="150" alt="SQL">
+<img src="./assets/go.svg" width="150" alt="Go">
+<img src="./assets/rust.svg" width="150" alt="Rust">
+<img src="./assets/cpp.svg" width="150" alt="C++">
+<img src="./assets/csharp.svg" width="150" alt="C#">
+<img src="./assets/c.svg" width="150" alt="C">
+<img src="./assets/assembly.svg" width="150" alt="Assembly">
+
+<img src="./assets/line.svg" width="100%" alt="">
+
+### **What I Build**
+
+**Systems**, drivers and tooling that works **close to memory**
+
+**Reverse engineering**, with or **without the source**
+
+**Security**, from **detection engines** to **sandboxing**
+
+**Networks**, traffic analysis and **high-volume collectors**
+
+**Intelligence**, open-source collection and **automated reporting**
+
+**Backend**, APIs, automation and **the databases behind them**
+
+<img src="./assets/line.svg" width="100%" alt="">
+
+### **10 Years in the Field**
+
+**2020 – 2023** off the grid
+
+**Mid 2024** back, and **the mask stays on**
+
 </div>
